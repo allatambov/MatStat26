@@ -93,3 +93,7 @@
 
 * Семинар 5. Дискретные случайные величины: часть 3 ([seminar05.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar05.pdf))
 
+### Неделя 6. Непрерывные случайные величины
+
+* Непрерывные случайные величины: часть 1 ([seminar06.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar06.pdf))
+
