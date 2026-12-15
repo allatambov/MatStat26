@@ -100,6 +100,6 @@
 
 * Непрерывные случайные величины: часть 1 ([seminar06.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar06.pdf))
 * Необязательное ДЗ3 к следующему семинару ([hw06.pdf](https://github.com/allatambov/MatStat26/blob/main/hw06.pdf))
-* Непрерывные случайные величины: часть 2 (seminar07.pdf)
+* Непрерывные случайные величины: часть 2 ([seminar07.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar07.pdf))
 
 
