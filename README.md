@@ -99,7 +99,7 @@
 Математическое ожидание и дисперсия непрерывной случайной величины.
 
 * Непрерывные случайные величины: часть 1 ([seminar06.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar06.pdf))
-* Необязательное ДЗ6 к следующему семинару ([hw06.pdf](https://github.com/allatambov/MatStat26/blob/main/hw06.pdf))
+* Необязательное ДЗ6 к следующему семинару ([hw06.pdf](https://github.com/allatambov/MatStat26/blob/main/hw06.pdf)), разбор задач ([hw06-solved.pdf](https://github.com/allatambov/MatStat26/blob/main/hw06-solved.pdf))
 * Непрерывные случайные величины: часть 2 ([seminar07.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar07.pdf))
 * Необязательное ДЗ7 для самоподготовки ([hw07.pdf](https://github.com/allatambov/MatStat26/blob/main/hw07.pdf))
 
