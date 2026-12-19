@@ -78,14 +78,14 @@
 Ряд распределения дискретной случайной величины. Математическое ожидание и его свойства.
 Совместное распределение двух дискретных случайных величин. Независимость двух случайных величин.
 
-* Семинар 3. Дискретные случайные величины: часть 1 ([seminar03.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar03.pdf))
+* Семинар 3. Дискретные случайные величины: часть 1 ([seminar03.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar03.pdf)), разбор задач №3-4 ([seminar03-sol.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar03-sol.pdf))
 * Необязательное ДЗ3 к следующему семинару ([hw03.pdf](https://github.com/allatambov/MatStat26/blob/main/hw03.pdf))
 
 ### Неделя 4. Дискретные случайные величины: часть 2
 
 Дисперсия случайной величины и ее свойства. Совместное распределение<br>двух дискретных случайных величин.
 
-* Семинар 4. Дискретные случайные величины: часть 2 ([seminar04.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar04.pdf))
+* Семинар 4. Дискретные случайные величины: часть 2 ([seminar04.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar04.pdf)), разбор задач №2-3 ([seminar04-sol.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar04-sol.pdf))
 
 ### Неделя 5. Дискретные случайные величины: часть 3
 
@@ -101,5 +101,6 @@
 * Непрерывные случайные величины: часть 1 ([seminar06.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar06.pdf))
 * Необязательное ДЗ6 к следующему семинару ([hw06.pdf](https://github.com/allatambov/MatStat26/blob/main/hw06.pdf))
 * Непрерывные случайные величины: часть 2 ([seminar07.pdf](https://github.com/allatambov/MatStat26/blob/main/seminar07.pdf))
+* Необязательное ДЗ7 для самоподготовки ([hw07.pdf](https://github.com/allatambov/MatStat26/blob/main/hw07.pdf))
 
 
